@@ -34,8 +34,8 @@
     "signature": {
       "title": "BANDOS - авторські страви",
       "file": "signature.xml",
-      "_note": "10 signature dishes. Put dish IDs (the number from https://bandos.com.ua/product/<ID>) or full product URLs here. EMPTY until the client sends the list.",
-      "products": []
+      "_note": "10 signature dishes. Put dish IDs (the number from https://bandos.com.ua/product/<ID>) or full product URLs here. Filled 2026-12-01 from the 10 screenshots the owner sent.",
+      "products": [1406, 1032, 726, 1495, 817, 820, 1056, 1358, 1418, 1417]
     }
   }
 }

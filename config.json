@@ -1,0 +1,41 @@
+{
+  "site": "https://bandos.com.ua",
+  "brand": "BANDOS",
+  "currency": "UAH",
+  "user_agent": "Mozilla/5.0 (compatible; BandosMetaFeed/1.0; +https://github.com/Gomuro/bandos-meta-feeds)",
+  "request_delay_seconds": 1.5,
+
+  "_unlisted_note": "Products that are in sitemap.xml but NOT shown in the site menu. 'skip' = leave them out of all feeds; 'out_of_stock' = put them into the all-dishes feed with availability=out of stock; 'in_stock' = put them in as in stock.",
+  "unlisted_products": "skip",
+
+  "google_product_category_food": "Food, Beverages & Tobacco > Food Items > Prepared Foods",
+  "google_product_category_drinks": "Food, Beverages & Tobacco > Beverages",
+  "_drinks_note": "Site category IDs whose products are drinks (get the Beverages Google category). 42 = Безалкогольні напої (incl. 60 = Лимонади).",
+  "drink_category_ids": [42],
+
+  "feeds": {
+    "all": {
+      "title": "BANDOS - усе меню",
+      "file": "all.xml",
+      "categories": "*"
+    },
+    "pizza": {
+      "title": "BANDOS - піца",
+      "file": "pizza.xml",
+      "_note": "21 = Піца від BANDOS (sub-categories 81 Піца 30 см, 82 Піца 40 см are included automatically)",
+      "categories": [21]
+    },
+    "sushi": {
+      "title": "BANDOS - суші та роли",
+      "file": "sushi.xml",
+      "_note": "114 = Суші та сети (all sub-categories: сети, Філадельфія, Каліфорнія, Дракони, Темпура, Запечені, Вегетаріанські, Роли від Шефа)",
+      "categories": [114]
+    },
+    "signature": {
+      "title": "BANDOS - авторські страви",
+      "file": "signature.xml",
+      "_note": "10 signature dishes. Put dish IDs (the number from https://bandos.com.ua/product/<ID>) or full product URLs here. EMPTY until the client sends the list.",
+      "products": []
+    }
+  }
+}

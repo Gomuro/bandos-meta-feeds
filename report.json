@@ -1,0 +1,32 @@
+{
+  "generated": "2026-12-01 15:38 UTC",
+  "stats": {
+    "menu_products": 112,
+    "sitemap_products": 225,
+    "unlisted_products": 113,
+    "unlisted_mode": "skip"
+  },
+  "feeds": {
+    "all": {
+      "file": "all.xml",
+      "items": 112
+    },
+    "pizza": {
+      "file": "pizza.xml",
+      "items": 20
+    },
+    "sushi": {
+      "file": "sushi.xml",
+      "items": 35
+    },
+    "signature": {
+      "file": "signature.xml",
+      "items": 0
+    }
+  },
+  "problems": [],
+  "http": {
+    "requests": 2,
+    "not_modified": 0
+  }
+}
